@@ -64,6 +64,10 @@ roles  = ["consumer"]
 name   = "python-project-template"
 roles  = ["consumer"]
 
+[[repo]]
+name   = "keyrag"
+roles  = ["consumer"]
+
 # ---------------------------------------------------------------------------
 # Plain repos - tracked for git status/fetch/fast-forward only, no dep chain
 # ---------------------------------------------------------------------------
